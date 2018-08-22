@@ -34,3 +34,8 @@ Note: Currently, 3D projection checkbox do not have a call back. So, it does not
 
 8. **Generating .stl files:** We are currently using an optimized code for generating .stl files from matlab 3D models. We are using a third party functions obtained from mathworks repositories. Though these codes are found to be efficient, we found issues with termination after .stl generation. Hence, while using the gui please look out in save folder, if the new stl file is generated. After a few seconds of finding it go to command window and press ctrl + c. Though this terminates the .stl generation process, the files are intact and should be able to reuse the GUI for more processing.
 ![](https://github.com/sanjayovs/imagesPages/blob/master/P6.JPG)
+
+
+
+**Bug Reports and Updates**
+A new bug was identified in the void region generation. Some material was observed in these regions and an update is made in the main file. Any such re occurances may be reported.
